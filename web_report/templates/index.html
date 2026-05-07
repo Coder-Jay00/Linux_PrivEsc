@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row">
+    <div class="col-lg-10 offset-lg-1">
+        <!-- Video Section -->
+        <div class="card shadow-sm mb-4">
+            <div class="card-header bg-dark text-white">Project Feedback & Learning Video</div>
+            <div class="card-body text-center p-0">
+                <div class="ratio ratio-16x9">
+                    <div class="bg-light d-flex align-items-center justify-content-center border-bottom video-placeholder">
+                        <div class="text-center">
+                            <i class="bi bi-play-circle-fill display-1 text-primary"></i>
+                            <p class="mt-2 text-muted">Video Placeholder: [Linux PrivEsc Feedback & Learning]</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Detailed Info Section -->
+        <div class="card shadow-sm">
+            <div class="card-body p-5 markdown-body">
+                {{ content|safe }}
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
